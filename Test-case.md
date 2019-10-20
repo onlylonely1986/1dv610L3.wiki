@@ -1,5 +1,7 @@
 # Test cases
 
+Here I have made some testcases to follow and se the results. As the tablet shows there are some unsolved cases yet and there is probably more to find if you search deeper.
+
 |TEST ID|Description|Result|
 |---|---|---|
 |1|Add new scribble|1/OK|
