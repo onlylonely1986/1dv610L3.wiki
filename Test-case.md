@@ -1,5 +1,13 @@
 # Test cases
 
+|TEST ID|Description|F2.1.0|
+|---|---|---|
+|1|Add new scribble|1/OK|
+|1.2|Hit enter after posting scribble|0|
+|1.3|Add new scribble, different user|1/OK|
+|1.4|Remove scribble|0|
+|||2/OK|
+
 ## Test case 1 - new scribble
 **precondition**: login with: username:Admin password:Password 
 
