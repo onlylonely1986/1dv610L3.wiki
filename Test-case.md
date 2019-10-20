@@ -22,12 +22,9 @@ Se the new post show up on page. Se that only Admin's scribbles has a remove but
 1. Hit enter again after posting a scribble.
 
 
-**Expected:**
+**Expected:** System should do nothing.
 
-System should do nothing.
-
-**Problem**
-System publish the last post again, as a new one. 
+**Problem**: System publish the last post again, as a new one. 
 
 ## Test case 1.3 - new scribble with different user
 **precondition**: login with: username:katt password:1234567
@@ -37,17 +34,13 @@ System publish the last post again, as a new one.
 1. Write "ok" in first box.
 2. Write "good" in second box.
 3. Hit enter.
-**Expected:**
-Se the new post show up on page. Se that only katt's scribbles has a remove button after.
+**Expected:**Se the new post show up on page. Se that only katt's scribbles has a remove button after.
 
 
 ## Test case 2 - remove scribble post
 **precondition**: use case 1.2
 
 1. Remove katt's post, hit the button Remove efter the scribble-post.
-**Expected:**
-Se the post disappear.
+**Expected:** The the post disappear.
 
-**Problem**
-
-The post is not disappear as it should.
+**Problem**: The post is not disappear as it should.
