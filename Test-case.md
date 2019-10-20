@@ -3,9 +3,9 @@
 |TEST ID|Description|Result|
 |---|---|---|
 |1|Add new scribble|1/OK|
-|1.2|Hit enter after posting a scribble|0|
+|1.2|Add invalid scribble|1/OK|
 |1.3|Add new scribble, different user|1/OK|
-|1.4|Add invalid scribble|1/OK|
+|1.4|Hit enter after posting a scribble|0|
 |2|Remove scribble|0|
 |||3/OK|
 
@@ -22,18 +22,16 @@
 
 Se the new post show up on page. Se that only Admin's scribbles has a remove button after.
 
+## Test case 1.2 - test invalid characters
+**precondition**: testcase 1.3
 
-## Test case 1.2 - hit enter after posting a scribble
-**precondition**: test case 1
+**postcondition**: new scribble post on page with another user
 
-**postcondition**: nothing should happend
+1. User give [<script>window.alert("sometext");</script>] and ['Try'].
+2. User hit enter.
 
-1. Hit enter again after posting a scribble.
+**Expected:** System show up message: "You are not allowed to publish that kind of characters!" and publish the scribble-item without tags.
 
-
-**Expected:** System should do nothing.
-
-**Problem**: System publish the last post again, as a new one. 
 
 ## Test case 1.3 - new scribble with different user
 **precondition**: login with: username:katt password:1234567
@@ -46,15 +44,19 @@ Se the new post show up on page. Se that only Admin's scribbles has a remove but
 
 **Expected:** Se the new post show up on page. Se that only katt's scribbles has a remove button after.
 
-## Test case 1.4 - test invalid characters
-**precondition**: testcase 1.3
 
-**postcondition**: new scribble post on page with another user
+## Test case 1.4 - hit enter after posting a scribble
+**precondition**: test case 1
 
-1. User give [<script>window.alert("sometext");</script>] and ['Try'].
-2. User hit enter.
+**postcondition**: nothing should happend
 
-**Expected:** System show up message: "You are not allowed to publish that kind of characters!" and publish the scribble-item without tags.
+1. Hit enter again after posting a scribble.
+
+
+**Expected:** System should do nothing.
+
+**Problem**: System publish the last post again, as a new one. 
+
 
 ## Test case 2 - remove scribble post
 **precondition**: use case 1.2
