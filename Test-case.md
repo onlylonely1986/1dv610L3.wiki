@@ -3,10 +3,11 @@
 |TEST ID|Description|Result|
 |---|---|---|
 |1|Add new scribble|1/OK|
-|1.2|Add invalid scribble|1/OK|
+|1.2|Hit enter after posting a scribble|0|
 |1.3|Add new scribble, different user|1/OK|
-|1.4|Remove scribble|0|
-|||2/OK|
+|1.3|Add invalid scribble|1/OK|
+|2|Remove scribble|0|
+|||3/OK|
 
 ## Test case 1 - new scribble
 **precondition**: login with: username:Admin password:Password 
@@ -45,6 +46,14 @@ Se the new post show up on page. Se that only Admin's scribbles has a remove but
 
 **Expected:** Se the new post show up on page. Se that only katt's scribbles has a remove button after.
 
+## Test case 1.4 - test invalid characters
+**precondition**: testcase 1.3
+
+**postcondition**: new scribble post on page with another user
+
+1. User give [<script>window.alert("sometext");</script>] and ['Try'].
+2. User hit enter.
+4. System show up message: "You are not allowed to publish that kind of characters!".
 
 ## Test case 2 - remove scribble post
 **precondition**: use case 1.2
