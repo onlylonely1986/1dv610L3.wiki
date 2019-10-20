@@ -5,7 +5,7 @@
 |1|Add new scribble|1/OK|
 |1.2|Hit enter after posting a scribble|0|
 |1.3|Add new scribble, different user|1/OK|
-|1.3|Add invalid scribble|1/OK|
+|1.4|Add invalid scribble|1/OK|
 |2|Remove scribble|0|
 |||3/OK|
 
