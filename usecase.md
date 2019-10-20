@@ -5,26 +5,23 @@
 
 **postcondition**: new scribble post on page
 
-1. Write "Hello" in first box.
-2. Write "Good day" in second box.
-3. Hit enter.
-4. Se the new post show up on page. Se that only Admin's scribbles has a remove button after.
+1. User give text input in both fields ['hej'] and ['good day'].
+2. User hit enter.
+4. System show up the new post on page with remove button after it.
 
 
-## Use case 1.2 - new scribble with different user
-**precondition**: login with: username:katt password:1234567
+## Use case 1.2 - new scribble with wrong input
+**precondition**: use case 1
 
-**postcondition**: new scribble post on page with another user
+**postcondition**: System should answer with message about unvalid input.
 
-1. Write "ok" in first box.
-2. Write "good" in second box.
-3. Hit enter.
-4. Se the new post show up on page. Se that only katt's scribbles has a remove button after.
+1. User give [<script>window.alert("sometext");</script>] and ['Try'].
+2. User hit enter.
+4. System show up message: "You are not allowed to publish that kind of characters!".
+
 
 ## Use case 2 - remove scribble post
-**precondition**: use case 1.2
+**precondition**: use case 1
 
-1. Remove katt's post, hit the button Remove efter the scribble-post.
-2. Se the post disappear.
-3. Reload.
-4. Se it is still not there.
+1. User hit the remove button.
+2. System let the post disappear.
