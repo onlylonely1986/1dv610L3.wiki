@@ -34,6 +34,7 @@ Se the new post show up on page. Se that only Admin's scribbles has a remove but
 1. Write "ok" in first box.
 2. Write "good" in second box.
 3. Hit enter.
+
 **Expected:**Se the new post show up on page. Se that only katt's scribbles has a remove button after.
 
 
