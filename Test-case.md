@@ -10,6 +10,7 @@
 3. Hit enter.
 
 **Expected:**
+
 Se the new post show up on page. Se that only Admin's scribbles has a remove button after.
 
 
@@ -20,10 +21,12 @@ Se the new post show up on page. Se that only Admin's scribbles has a remove but
 
 1. Hit enter again after posting a scribble.
 
+
 **Expected:**
+
 System should do nothing.
 
-## Problem
+**Problem**
 System publish the last post again, as a new one. 
 
 ## Test case 1.3 - new scribble with different user
@@ -45,5 +48,6 @@ Se the new post show up on page. Se that only katt's scribbles has a remove butt
 **Expected:**
 Se the post disappear.
 
-## Problem
+**Problem**
+
 The post is not disappear as it should.
