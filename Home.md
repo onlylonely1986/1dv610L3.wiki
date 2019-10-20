@@ -1,5 +1,5 @@
 Welcome to the 1dv610L3 wiki!
-
-* [README](https://github.com/1dv430/ln222tu-project/wiki/Post--Mortem)
-* [Use cases](https://github.com/1dv430/ln222tu-project/wiki/%22Mina-Sagor%22-%E2%80%93--Vision)
-* [Test cases](https://github.com/1dv430/ln222tu-project/wiki/Product--backlog)
+https://github.com/onlylonely1986/1dv610L3.wiki.git
+* [README](https://github.com/onlylonely1986/1dv610L3.wiki/read-me
+* [Use cases](https://onlylonely1986/1dv610L3.wiki/usecase)
+* [Test cases](https://onlylonely1986/1dv610L3.wiki/wiki/testcase)
