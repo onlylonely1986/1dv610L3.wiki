@@ -60,6 +60,7 @@ Se the new post show up on page. Se that only Admin's scribbles has a remove but
 **precondition**: use case 1.2
 
 1. Remove katt's post, hit the button Remove efter the scribble-post.
+
 **Expected:** The the post disappear.
 
 **Problem**: The post is not disappear as it should.
