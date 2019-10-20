@@ -3,7 +3,7 @@
 |TEST ID|Description|Result|
 |---|---|---|
 |1|Add new scribble|1/OK|
-|1.2|Hit enter after posting scribble|0|
+|1.2|Add invalid scribble|1/OK|
 |1.3|Add new scribble, different user|1/OK|
 |1.4|Remove scribble|0|
 |||2/OK|
