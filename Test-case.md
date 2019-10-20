@@ -53,7 +53,8 @@ Se the new post show up on page. Se that only Admin's scribbles has a remove but
 
 1. User give [<script>window.alert("sometext");</script>] and ['Try'].
 2. User hit enter.
-4. System show up message: "You are not allowed to publish that kind of characters!".
+
+**Expected:** System show up message: "You are not allowed to publish that kind of characters!" and publish the scribble-item without tags.
 
 ## Test case 2 - remove scribble post
 **precondition**: use case 1.2
