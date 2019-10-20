@@ -1,6 +1,6 @@
 # Test cases
 
-|TEST ID|Description|F2.1.0|
+|TEST ID|Description|Result|
 |---|---|---|
 |1|Add new scribble|1/OK|
 |1.2|Hit enter after posting scribble|0|
@@ -43,7 +43,7 @@ Se the new post show up on page. Se that only Admin's scribbles has a remove but
 2. Write "good" in second box.
 3. Hit enter.
 
-**Expected:**Se the new post show up on page. Se that only katt's scribbles has a remove button after.
+**Expected:** Se the new post show up on page. Se that only katt's scribbles has a remove button after.
 
 
 ## Test case 2 - remove scribble post
